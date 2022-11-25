@@ -1,0 +1,1 @@
+The RMMBY wiki contains information on how to add RMMBY to a new game, requirements for using RMMBY, and information on different features.
