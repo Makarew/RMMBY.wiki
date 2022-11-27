@@ -1,3 +1,5 @@
+_Page last updated for RMMBY Core version 0.5.0_
+
 Adding RMMBY to a new game is made to be as simple as possible. Only the two files in RMMBY.Editable are required to edit. The files do contain some code specific to RWBY: Arrowfell.
 
 # ListenToLoadMenu
