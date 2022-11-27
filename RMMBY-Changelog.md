@@ -1,4 +1,4 @@
-This is the history of RMMBY.
+_Current released version of RMMBY Core: 0.5.0_
 
 # 0.6.0
 * Added GameBanana 1-Click support.
