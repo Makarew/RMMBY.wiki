@@ -1,3 +1,5 @@
+_Page last updated for RMMBY Core version 0.5.0_
+
 Creating a mod menu should be an easy task. There's just a couple of things that need to be named and placed correctly. It is recommended to download the Mod Menu Maker Unity Project from releases. This includes an example mod menu you can edit, along with an exporter. The project is made with Unity 2021.3.5f1. You should make a new project for the version of Unity your game uses. Don't forget to add the Editor folder from the included project to your new project.
 
 # Scene Setup
