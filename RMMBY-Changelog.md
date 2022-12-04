@@ -1,4 +1,8 @@
-_Current released version of RMMBY Core: 0.5.0_
+_Current released version of RMMBY Core: 0.6.1_
+
+# 0.6.1
+* Added ModListSelectionPeak to the data file.
+* Added ModListSelectionValley to the data file.
 
 # 0.6.0
 * Added GameBanana 1-Click support.
