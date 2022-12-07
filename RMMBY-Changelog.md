@@ -5,11 +5,17 @@ _Current released version of RMMBY Core: 0.6.1_
 * Added reference resolution to the data file.
 * Added console toggle key to InputHandler.
 * Added datapath to the data file.
+* Added horizontal offset option to mod menu buttons.
+* Added horizontal scrolling to mod menu buttons.
+* Added input options for left and right for mod menu buttons.
 * All mods will now be disabled if the game folder is moved.
 * Console is now hidden when RMMBY is loaded.
 * Console can be toggled on and off with a key press.
 * DataReader will now return "INVALID DATA TYPE" if there's an error reading the data file.
 * The mod menu will now display an error if the data file is missing any required values.
+* "UnHighlight" on mod buttons now gets disabled when highlighted.
+* "ChoiceBack" on mod options now gets disabled when highlighted.
+* Fixed names for ModListSelectionPeak and ModListSelectionValley.
 
 # 0.6.1
 * Added ModListSelectionPeak to the data file.
