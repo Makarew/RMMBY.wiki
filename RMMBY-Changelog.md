@@ -8,6 +8,12 @@ _Current released version of RMMBY Core: 0.6.1_
 * Added horizontal offset option to mod menu buttons.
 * Added horizontal scrolling to mod menu buttons.
 * Added input options for left and right for mod menu buttons.
+* Added info menu.
+* Added "RequiresRestartToUnload" to mod metadata.
+* Changed "ModMenu" scene name to "RMMBYModMenu".
+* Changed "LoadModMenu.CheckForBundle" to now require a scene name.
+* Fixed names for ModListSelectionPeak and ModListSelectionValley.
+* Game will now restart if a mod can't unload properly without it.
 * All mods will now be disabled if the game folder is moved.
 * Console is now hidden when RMMBY is loaded.
 * Console can be toggled on and off with a key press.
@@ -15,7 +21,7 @@ _Current released version of RMMBY Core: 0.6.1_
 * The mod menu will now display an error if the data file is missing any required values.
 * "UnHighlight" on mod buttons now gets disabled when highlighted.
 * "ChoiceBack" on mod options now gets disabled when highlighted.
-* Fixed names for ModListSelectionPeak and ModListSelectionValley.
+* "WriteToFile" has been moved to the "RMMBY.Helpers" namespace.
 
 # 0.6.1
 * Added ModListSelectionPeak to the data file.
