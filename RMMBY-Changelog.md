@@ -1,4 +1,4 @@
-_Current released version of RMMBY Core: 0.6.1_
+_Current released version of RMMBY Core: 0.7.0_
 
 # 0.7.0
 * Added automatic resolution scaling to the mod menu.
