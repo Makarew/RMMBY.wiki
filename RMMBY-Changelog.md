@@ -1,4 +1,10 @@
-_Current released version of RMMBY Core: 0.7.0_
+_Current released version of RMMBY Core: 0.7.1_
+
+# 0.7.1
+* Added "ObjectFinders" to the "RMMBY.Helpers" namespace.
+* Select and back will no longer run every frame the button is held down.
+* Mod options now get properly reset.
+* Removed unnecessary variables.
 
 # 0.7.0
 * Added automatic resolution scaling to the mod menu.
