@@ -6,6 +6,8 @@ _Current released version of RMMBY Core: 0.7.1_
 * Added "FindAllObjectsStartsWithName" to ObjectFinders".
 * Added "FindAllObjectsContainingName" to ObjectFinders".
 * Added "FindAllObjectsContainingNameInList" to ObjectFinders".
+* Changed the GameBanana 1-Click Installer to be a universal application. All games using RMMBY should now use "rmmby://" for their schema on GameBanana, and the installer will use a separate schema [(All schemas found here)](https://raw.githubusercontent.com/Makarew/RMMBYInstallers/main/installers.txt) in the registry to install to the game's mod folder.
+* Changed the registry key added by RMMBY Core.
 * Changed the GameBanana 1-Click installer to use 7Zip for extraction, allowing the installer to install archives that aren't .zip files.
 * Changed most methods to be public.
 * Changed "MetadataBase" to not require modules if the .json isn't for a plugin type.
