@@ -1,5 +1,16 @@
 _Current released version of RMMBY Core: 0.7.1_
 
+# 0.8.0
+* Added catches to "LoadModMenu".
+* Added "FindAllObjectsEndsWithName" to ObjectFinders".
+* Added "FindAllObjectsStartsWithName" to ObjectFinders".
+* Added "FindAllObjectsContainingName" to ObjectFinders".
+* Added "FindAllObjectsContainingNameInList" to ObjectFinders".
+* Changed the GameBanana 1-Click installer to use 7Zip for extraction, allowing the installer to install archives that aren't .zip files.
+* Changed most methods to be public.
+* Changed "MetadataBase" to not require modules if the .json isn't for a plugin type.
+* Fixed a softlock that would occur if you loaded the mod menu without any mods installed.
+
 # 0.7.1
 * Added "ObjectFinders" to the "RMMBY.Helpers" namespace.
 * Select and back will no longer run every frame the button is held down.
